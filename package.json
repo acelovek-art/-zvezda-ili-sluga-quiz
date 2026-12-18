@@ -1,0 +1,13 @@
+{
+  "name": "zvezda-ili-sluga-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Многопользовательский библейский квиз до 50 участников",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
