@@ -11,6 +11,7 @@ const questions = JSON.parse(fs.readFileSync(path.join(__dirname, "questions.jso
 const rooms = new Map();
 
 app.use(express.static(path.join(__dirname, "public")));
+app.get("/", (_req, res) => res.sendFile(path.join(__dirname, "index.html")));
 app.get("/health", (_req, res) => res.json({ ok: true, service: "zvezda-quiz" }));
 
 function makeCode() {
